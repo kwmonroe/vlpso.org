@@ -174,21 +174,22 @@
     <img src="assets/griffin_logo.png" alt="Valor Leander logo" class="header-logo" />
 </header>
 
-    <!DOCTYPE html>
+   <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Centered Link Image</title>
     <style>
-        /* Center the container on the page */
+        /* Center the container horizontally without vertical padding */
         .image-container {
             display: flex;
             justify-content: center;
-            align-items: center;
-            min-height: 100vh; /* Optional: centers vertically on the screen */
-            padding: 20px;
+            align-items: flex-start; /* Aligns to the top */
+            padding: 0 20px; /* 0px padding top/bottom, 20px padding left/right for mobile safety */
+            margin: 0; /* Ensures no default browser margin is adding space */
             box-sizing: border-box;
+            width: 100%;
         }
 
         /* Styling for the link/image wrapper */
@@ -205,6 +206,13 @@
             height: auto; /* Maintains the aspect ratio */
             display: block; /* Removes inline spacing issues */
             border: none; /* Removes default image border on some older browsers */
+            margin: 0 auto; /* Centers it if needed */
+        }
+
+        /* Remove default browser margin from body to ensure it starts at the very top */
+        body {
+            margin: 0;
+            padding: 0;
         }
     </style>
 </head>
@@ -223,7 +231,7 @@
 
 </body>
 </html>
-
+    
 <div class="content-wrapper">
     <main class="main-content">
         <section class="content-box wishlist-intro">
